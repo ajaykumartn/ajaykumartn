@@ -1,41 +1,53 @@
+# Hey, I'm Ajay 👋
 
-### Hi there, I'm Ajay Kumar 👋(Bangalore, Karnataka, India)
+### AI Engineer × Product Builder · Founder of [VidyaTid](https://vidyatid.in)
 
-I'm a third-year **B.Tech Computer Science and Engineering student** with a major in **Artificial Intelligence and Machine Learning**. I'm passionate about building and deploying intelligent systems that solve real-world problems.
+I build intelligent software that solves real problems. I take ideas from a problem statement to a working, deployed product: architecture, backend, AI integration and cloud.
+
+- 🎓 B.Tech (Honours) CSE, AI & ML specialization @ RV University, Bangalore (2023–2027)
+- 🚀 Currently building **VidyaTid**, an AI learning platform, and **ARI Sync**, a real-time AI coaching engine
+- 🔍 Exploring LLMs, RAG systems and on-device AI
+- 💼 Open to SDE / AI-ML roles and internships
 
 ---
 
-### `👀 I’m interested in ...`
+## 🛠️ Tech Stack
 
-My interests span across the full spectrum of AI development, from foundational algorithms to deployment and optimization.
+**Languages:** Python · JavaScript · TypeScript · C++ · SQL  
+**AI / ML:** PyTorch · TensorFlow · LangChain · OpenCV · MediaPipe · LLMs · RAG  
+**Backend:** FastAPI · REST APIs · WebSockets · Celery  
+**Frontend:** React · TypeScript · Tailwind CSS · Three.js  
+**Data:** PostgreSQL · Redis · pgvector  
+**Cloud & DevOps:** Docker · Kubernetes · Cloudflare · CI/CD
 
-* **🤖 Artificial Intelligence & Deep Learning:** I have a strong focus on image classification, object detection, and model optimization. I've worked on projects like real-time face mask detection and optimizing inference speed with **TensorRT**. I'm also fascinated by the math behind optimizers like **Adam, RMSProp, and AdaGrad**.
-* **🌐 Full-Stack Web Development:** I enjoy bringing my models to life by building complete applications around them. I have experience with **Flask** for creating backends and integrating them with a user-facing frontend.
-* **⚛️ Quantum Computing:** I'm exploring the next frontier of computation, including the principles of quantum gates and algorithms like **Grover's and Deutsch-Jozsa**.
-* **⚙️ Core Computer Science:** I have a solid interest in the fundamentals, especially **C programming**, with a focus on pointers and memory management.
-* **📸 Photography:** Outside of tech, I love exploring the world through a camera lens and have a keen interest in understanding the **exposure triangle** (Aperture, Shutter Speed, ISO).
+---
 
-### `🌱 I’m currently learning ...`
+## 🔥 Featured Projects
 
-I'm a firm believer in "learning by doing." My current focus is on:
+| Project | What it does | Stack |
+|---|---|---|
+| **[VidyaTid](https://vidyatid.in)** | AI tutor for competitive exam prep. RAG over curated content for grounded answers and adaptive study plans | FastAPI · pgvector · LLMs · Cloudflare |
+| **[ARI Sync](https://ajaytn.in/work/ari-sync)** | Real-time AI coaching. Pose tracking at ~30 FPS, 2.5 ms form checks, offline voice coaching via a local LLM | MediaPipe · FastAPI · React · Ollama |
+| **[AI Contract Copilot](https://ajaytn.in/work/ai-contract-copilot)** | Reads contracts: clause extraction, risk detection, semantic search, counter-proposal drafts | LLMs · pgvector · FastAPI |
+| **[AI Raitha Mitra](https://ajaytn.in/work/raitha-mitra)** | Agricultural intelligence for farmers. Leaf-photo disease diagnosis with AI advisory | TensorFlow · Gemini |
 
-* Building **"AI Raitha Mitra,"** a full-stack agricultural assistant app using Flask.
-* Developing my **personal portfolio website** to showcase my projects and skills.
-* Actively participating in **hackathons** to challenge myself and learn new technologies under pressure.
+👉 Full case studies: **[ajaytn.in/work](https://ajaytn.in/work)**
 
-### `💞️ I’m looking to collaborate on ...`
+---
 
-I'm always open to new challenges and working with a team. I'm especially excited to collaborate on:
+## 🏆 Highlights
 
-* **AI/ML-focused hackathons** (like the ones I've joined on Devpost!)
-* Open-source **computer vision projects**.
-* **Full-stack applications** that have an interesting AI or data-driven component.
+- Qualified for the State-Level OpenAI Academy × NxtWave Buildathon 2025
+- NPTEL Elite certification (87%) in Affective Computing, IIT Madras & IIIT Delhi
+- Organized the MLX "Code, Train, Deploy!" ML hackathon: 50+ submissions worldwide
+- Generative AI internship at Broadrange.AI (RV University International Collaboration Program)
 
-### `📫 How to reach me ...`
+---
 
-* **tnajaykumar563@gmail.com**
+## 📫 Let's Connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ajaytn.in-22d3ee?style=for-the-badge)](https://ajaytn.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ajaykumartn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ajaykumartn/)
+[![Email](https://img.shields.io/badge/Email-tnajaykumar563%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tnajaykumar563@gmail.com)
 
-### `⚡ Fun fact: ...`
-
-When I'm not compiling code or training a model, I'm probably experimenting with my camera settings to capture the perfect shot!
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ajaykumartn&show_icons=true&theme=tokyonight&hide_border=true)
